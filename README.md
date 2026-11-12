@@ -305,14 +305,27 @@ An automated test runner (`npm test`) has not been configured in `server/package
 
 ---
 
-## Screenshots / Demo Recording
+## Screenshots
 
-> *Add screenshots or a 2–3 minute screen recording link here before final submission.*
->
-> - `[Screenshot: Login & Registration]`
-> - `[Screenshot: Dashboard & Add Reading Modal]`
-> - `[Screenshot: Daily & Monthly Reports]`
-> - `[Demo Video Link]`
+### Login Screen
+![Sweety Login Screen](docs/screenshots/login.png)
+*Editorial login screen with the daily glucose rhythm illustration, accessible password toggle, and link to registration.*
+
+### Dashboard & Readings List
+![Sweety Dashboard](docs/screenshots/dashboard.png)
+*Authenticated dashboard showing today's date, daily reading progress, and recent readings with Edit and Delete actions.*
+
+### Log a Reading Modal
+![Log a Reading Modal](docs/screenshots/add-reading.png)
+*Modal form for recording a blood glucose reading by date, mealtime slot, and value (40–600 mg/dL).*
+
+### Daily Report
+![Daily Glucose Report](docs/screenshots/daily-report.png)
+*Daily report displaying Average, Highest, Lowest, total count, and slot-by-slot readings for the selected date.*
+
+### Month-to-Date Report
+![Month-to-Date Glucose Report](docs/screenshots/monthly-report.png)
+*Month-to-date report summarizing readings from the 1st of the month through today.*
 
 ---
 
